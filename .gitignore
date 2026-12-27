@@ -9,3 +9,4 @@ __pycache__/
 .zed/
 */Makefile
 pyrightconfig.json
+face_test/todo
