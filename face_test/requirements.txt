@@ -8,3 +8,4 @@ adafruit_button==1.11.9
 adafruit_display_shapes==2.11.2
 adafruit_display_text==5.0.7
 adafruit_imageload==1.24.9
+adafruit_displayio_layout==3.2.1
